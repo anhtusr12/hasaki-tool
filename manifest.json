@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Hasaki Price Watcher v1.4 - Checkout No Price Check",
+  "version": "1.4.0",
+  "description": "Chỉ so giá ở giỏ Hasaki; sang checkout bỏ qua mọi mức giá và spam nút Đặt hàng.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://hasaki.vn/checkout/cart*",
+        "https://hasaki.vn/checkout*",
+        "https://www.hasaki.vn/checkout/cart*",
+        "https://www.hasaki.vn/checkout*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": ["core.js", "content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

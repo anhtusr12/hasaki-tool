@@ -1,0 +1,215 @@
+#hasaki-price-watcher,
+#hasaki-price-watcher * {
+  box-sizing: border-box !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+#hasaki-price-watcher {
+  position: fixed !important;
+  z-index: 2147483647 !important;
+  right: 18px !important;
+  bottom: 18px !important;
+  width: 336px !important;
+  color: #163c31 !important;
+  background: #ffffff !important;
+  border: 1px solid #cfe0da !important;
+  border-radius: 16px !important;
+  box-shadow: 0 16px 44px rgba(18, 58, 46, 0.24) !important;
+  padding: 16px !important;
+  font-size: 13px !important;
+  line-height: 1.35 !important;
+}
+
+#hasaki-price-watcher.is-collapsed {
+  width: 270px !important;
+}
+
+#hasaki-price-watcher.is-collapsed #hpw-body {
+  display: none !important;
+}
+
+#hpw-collapse {
+  position: absolute !important;
+  top: 10px !important;
+  right: 10px !important;
+  width: 28px !important;
+  height: 28px !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  color: #1f6f54 !important;
+  background: #eef7f3 !important;
+  cursor: pointer !important;
+  font-size: 18px !important;
+}
+
+.hpw-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 34px 14px 0 !important;
+}
+
+.hpw-title > span {
+  display: grid !important;
+  place-items: center !important;
+  width: 34px !important;
+  height: 34px !important;
+  border-radius: 50% !important;
+  color: #fff !important;
+  background: #287759 !important;
+  font-weight: 800 !important;
+  font-size: 17px !important;
+}
+
+.hpw-title strong,
+.hpw-title small {
+  display: block !important;
+}
+
+.hpw-title strong {
+  font-size: 15px !important;
+}
+
+.hpw-title em {
+  color: #ed5b19 !important;
+  font-size: 11px !important;
+  font-style: normal !important;
+}
+
+.hpw-title small {
+  color: #668078 !important;
+  margin-top: 2px !important;
+  font-size: 11px !important;
+}
+
+#hasaki-price-watcher label {
+  display: block !important;
+  color: #314d45 !important;
+  font-weight: 700 !important;
+  margin: 10px 0 0 !important;
+}
+
+#hasaki-price-watcher input:not([type="checkbox"]) {
+  display: block !important;
+  width: 100% !important;
+  height: 38px !important;
+  margin-top: 5px !important;
+  padding: 0 10px !important;
+  color: #173d32 !important;
+  background: #fff !important;
+  border: 1px solid #b9d0c8 !important;
+  border-radius: 8px !important;
+  outline: none !important;
+  font-size: 13px !important;
+}
+
+#hasaki-price-watcher input:not([type="checkbox"]):focus {
+  border-color: #287759 !important;
+  box-shadow: 0 0 0 3px rgba(40, 119, 89, 0.12) !important;
+}
+
+.hpw-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 10px !important;
+}
+
+#hasaki-price-watcher .hpw-check {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 8px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+.hpw-check input {
+  accent-color: #287759 !important;
+  margin: 2px 0 0 !important;
+}
+
+#hasaki-price-watcher .hpw-warning {
+  color: #a33c15 !important;
+}
+
+.hpw-price-row {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-top: 13px !important;
+  padding: 10px 0 !important;
+  border-top: 1px solid #e2ece8 !important;
+}
+
+.hpw-price-row strong {
+  color: #ed5b19 !important;
+  font-size: 15px !important;
+}
+
+#hpw-status {
+  min-height: 42px !important;
+  padding: 10px !important;
+  border-radius: 9px !important;
+  background: #f3f6f5 !important;
+  color: #536c64 !important;
+}
+
+#hpw-status[data-tone="waiting"] {
+  background: #fff8e8 !important;
+  color: #7a5710 !important;
+}
+
+#hpw-status[data-tone="matched"] {
+  background: #e9f7ef !important;
+  color: #17613e !important;
+}
+
+#hpw-status[data-tone="error"] {
+  background: #fff0ec !important;
+  color: #9f321d !important;
+}
+
+.hpw-actions {
+  display: grid !important;
+  grid-template-columns: 1fr 82px !important;
+  gap: 8px !important;
+  margin-top: 10px !important;
+}
+
+.hpw-actions button {
+  height: 40px !important;
+  border: 0 !important;
+  border-radius: 9px !important;
+  font-weight: 800 !important;
+  cursor: pointer !important;
+}
+
+#hpw-start {
+  color: #fff !important;
+  background: #287759 !important;
+}
+
+#hpw-stop {
+  color: #8e361c !important;
+  background: #fff0e8 !important;
+}
+
+.hpw-actions button:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+}
+
+.hpw-note {
+  margin: 9px 0 0 !important;
+  color: #748981 !important;
+  font-size: 10.5px !important;
+}
+
+@media (max-width: 520px) {
+  #hasaki-price-watcher {
+    right: 8px !important;
+    bottom: 8px !important;
+    width: calc(100vw - 16px) !important;
+    max-height: calc(100vh - 16px) !important;
+    overflow: auto !important;
+  }
+}
